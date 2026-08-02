@@ -1,0 +1,2 @@
+WIFI_SSID = "NAZWA SIECI WIFI 2.4GHz"
+NAZWA_PLIKU = "pomiary.csv"
