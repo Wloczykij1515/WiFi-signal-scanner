@@ -75,7 +75,6 @@ ssid,rssi_dbm,mac,zasieg
 ```
 ├── main.py
 ├── config.py
-├── boot.py
 ├── pomiary.csv   ← generowany automatycznie przy pierwszym pomiarze
 └── README.md
 ```
