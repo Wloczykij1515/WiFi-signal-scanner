@@ -59,7 +59,7 @@ Po podłączeniu ESP32 do zasilania urządzenie:
 ## 🖥️ Przykładowy output konsoli
 ```shell
 Skanowanie w poszukiwaniu: Tenda_866500...
-SSID: Tenda_866500 | RSSI: -49 dBm | MAC: cc:2d:21:86:65:01 | ZASIĘG: BARDZO DOBRY
+SSID: Tenda_866500 | RSSI: -49 dBm | MAC: xx:xx:xx:xx:xx:xx | ZASIĘG: BARDZO DOBRY
 ```
 
 ## 📊 Zapis do pliku CSV
